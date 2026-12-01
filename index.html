@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-Dev-Personal-Delivery</title>
+  <style>
+    body{font:16px/1.7 system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1f2328;background:#fff}
+    header{border-bottom:1px solid #d0d7de;padding-bottom:16px;margin-bottom:24px}
+    h1{font-size:24px;margin:0 0 6px}
+    h2{font-size:18px;margin-top:28px;border-left:4px solid #0969da;padding-left:10px}
+    nav a{margin-right:16px;color:#0969da;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    code{background:#f6f8fa;padding:2px 5px;border-radius:4px;font-size:14px}
+    .note{background:#f6f8fa;border:1px solid #d0d7de;border-radius:8px;padding:14px 16px;margin:16px 0}
+    footer{margin-top:40px;padding-top:16px;border-top:1px solid #d0d7de;font-size:13px;color:#57606a}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI-Dev-Personal-Delivery</h1>
+    <p>個人開発者専用のローカル HTML 納品・整合性確認補助ツール</p>
+    <nav>
+      <a href="./">概要</a>
+      <a href="./privacy.html">プライバシーポリシー</a>
+      <a href="./terms.html">利用規約</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="note">
+      本アプリケーション（AI-Dev-Personal-Delivery）は、開発者本人のローカル端末（Mac）上でのみ動作する個人利用限定のユーティリティです。一般利用者向けの公開サービス・商用サービスではありません。
+    </div>
+
+    <h2>主な機能</h2>
+    <ul>
+      <li>本人が Google Picker で明示的に選択した Google Drive フォルダへのバージョン付き静的 HTML ファイルのアップロード</li>
+      <li>アップロード直後のファイル読み戻しおよび SHA-256 / MD5 ハッシュ照合による整合性確認</li>
+      <li>不具合発生時に、本ツールが作成した対象バージョンの HTML ファイルを本人が選択した退避フォルダへ移動する切り戻し補助</li>
+    </ul>
+
+    <h2>Google Drive へのアクセス範囲</h2>
+    <p>本 OAuth アプリが要求する権限は最小限の <code>drive.file</code> およびアカウント確認用の <code>userinfo.email</code> のみです。Google Drive 全体へのフルアクセス権限は要求しません。</p>
+    <p>データの取り扱い・権限の詳細は <a href="./privacy.html">プライバシーポリシー</a>、利用条件は <a href="./terms.html">利用規約</a> をご確認ください。</p>
+  </main>
+
+  <footer>
+    <p>AI-Dev-Personal-Delivery — Personal Use Only</p>
+  </footer>
+</body>
+</html>
